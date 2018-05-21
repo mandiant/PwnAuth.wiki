@@ -1,4 +1,4 @@
-#Basic Usage
+# Basic Usage
 
 PwnAuth is designed to be used inside of a browser. In order to use the web console you must be logged in. Initially there is only one user, the superuser created at install time. If you wish to add more users navigate to `https://<yoursite>/admin` and create more users.
 
@@ -15,3 +15,6 @@ The application can be controlled from the four drop-downs at the top of the pag
 
 
 Depending on the selections you made, additional input fields may appear. Some of these may be required and will determine the data that is queried from the API.
+
+# Modules
+[Office 365](https://github.com/fireeye/PwnAuth/wiki/Office-365-Module)
