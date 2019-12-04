@@ -1,7 +1,7 @@
 # Requirements
 
-* A valid OAuth application. Create yours at the [Microsoft App Portal](https://apps.dev.microsoft.com)
-* You must create a "Web" platform with a proper Redirect URL. The default configuration for PwnAuth is `/oauth/api/microsoft/callback`
+* A valid app registration within the Azure Active Directory Blade. Create yours at the [Microsoft Azure Portal](https://portal.azure.com)
+* You must create a "Web" Redirect URL. The default configuration for PwnAuth is `/oauth/api/microsoft/callback`
 * Be sure to create a secret key and ensure your permissions include `user.read` and `offline_access`
 
 # App Installation
